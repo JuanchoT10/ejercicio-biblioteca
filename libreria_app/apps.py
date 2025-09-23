@@ -1,6 +1,6 @@
 from django.apps import AppConfig
 
 
-class AppLibreriaConfig(AppConfig):
+class BibliotecaConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'libreria'
+    name = 'biblioteca'
