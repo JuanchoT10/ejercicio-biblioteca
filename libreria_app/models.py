@@ -1,7 +1,7 @@
 from django.db import models
-import datetime
+from django.utils import timezone
+ahora = timezone.now
 
-ahora = datetime.datetime.now
 
 # Create your models here.
 

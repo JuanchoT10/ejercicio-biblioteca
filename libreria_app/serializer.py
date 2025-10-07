@@ -2,6 +2,15 @@ from rest_framework import serializers
 from .models import Nacionalidad, Autor, Comuna, Direccion, Biblioteca, Lector, TipoCategoria, Categoria, Libro, Prestamo
 
 
+# class MiModeloSerializer(serializers.ModelSerializer):
+#     class Meta:
+#         model = Modelo_1
+         
+#         fields = ("fullname","Languaje","is_active")
+#         #atributos o campos de modelo.
+#         fields = "__all__" #trae a todos los campos del modelo
+
+
 class Nacionalidad_Serializer(serializers.ModelSerializer):
     class Meta:
         model = Nacionalidad

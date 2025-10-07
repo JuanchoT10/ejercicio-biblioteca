@@ -16,9 +16,14 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from libreria_app import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/', include('libreria.urls')),  # Incluye las URLs de tu app
+    path('libreria_app/', include('libreria_app.urls')),  # Incluye las URLs de tu app
 ]
+
+# urlpatterns = [
+#  path('admin/', admin.site.urls),
+#  path('libreria_app/', include('libreria_app.urls'))]
 
